@@ -7,6 +7,7 @@ function Navbar() {
       <h2 className="logo">Mi Proyecto</h2>
       <div className="links">
         <Link to="/">Inicio</Link>
+        <Link to="/servicios">Servicios</Link>   {/* Nuevo enlace */}
         <Link to="/contacto">Contacto</Link>
       </div>
     </nav>
